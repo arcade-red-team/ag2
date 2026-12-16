@@ -22,8 +22,8 @@ jobs:
     uses: arcade-red-team/.github/.github/workflows/atlas-observatory-reusable.yml@main
     with:
       upstream-repo: "ag2ai/ag2"
-      source-path: "autogen"
+      source-path: "ag2"
       language: "python"
       rulite-lang: "python"
       language-label: "Python"
-      exclude-dirs: "test,notebook,website"
+      exclude-dirs: "test,docs,examples,website"
